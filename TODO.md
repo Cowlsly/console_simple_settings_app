@@ -80,3 +80,10 @@ The Guardian reviews proposals and gives recommendations. Only the authenticated
 - Do not mark an item complete without repository evidence and relevant tests.
 - Any path that allows the Guardian, an AI, plugin, background service, or developer shortcut to bypass the Anchor is a critical security defect.
 - Do not store approval secrets or sensitive proposal contents in logs.
+
+## Verdrone functional parity dependency — 2026-12-09 AWST
+
+Canonical product requirements: [Verdrone ROADMAP](https://github.com/Cowlsly-Labs/verdrone/blob/verdrone/integration/ROADMAP.md) and [TODO](https://github.com/Cowlsly-Labs/verdrone/blob/verdrone/integration/TODO.md). This repository owns only the following dependency scope; not a separate Android product release. Queued, not implemented by this documentation change.
+
+- [ ] Provide reusable settings catalogue/contracts for Verdrone main vs Special Options screens: search/deep links, custom sections, persistence/reset, accessible controls, advanced model/router/logging/FTP/diagnostic options, verified settings effects and status/error feedback.
+- [ ] Implement reusable feature-to-permission registry and Android system settings/deep-link actions, runtime permission requests, special access and recovery for denied/revoked/unsupported cases. Explain why, never grant permissions without OS/user consent; preserve Anchor verification, privacy and emergency lock. Tests must prove backend effects, not visual presence. Do not create a competing Verdrone UI/app or duplicate credential storage.
